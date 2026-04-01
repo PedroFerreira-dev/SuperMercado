@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <LinearLayout
+        android:layout_width="409dp"
+        android:layout_height="729dp"
+        android:orientation="vertical"
+        tools:layout_editor_absoluteX="1dp"
+        tools:layout_editor_absoluteY="1dp"
+        tools:ignore="MissingConstraints">
+
+        <TextView
+            android:id="@+id/txtInfo"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="#CEB4B4"
+            android:text="Sistema de compras"
+            android:textAlignment="center"
+            android:textSize="34sp" />
+
+        <CheckBox
+            android:id="@+id/chkArroz"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Arroz (R$12,35)" />
+
+        <CheckBox
+            android:id="@+id/chkLeite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Leite (R$2,48)" />
+
+        <CheckBox
+            android:id="@+id/chkCarne"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Carne (R$23,99)" />
+
+        <CheckBox
+            android:id="@+id/chkFeijao"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Feijão (R$4,30)" />
+
+        <CheckBox
+            android:id="@+id/chkRefrigerante"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Refrigerante Coca-Cola 2L (R$5,09)" />
+
+        <Button
+            android:id="@+id/btnCalcular"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:onClick="calcularSoma"
+            android:text="CALCULAR TOTAL DA COMPRA" />
+
+        <EditText
+            android:id="@+id/edtResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="10"
+            android:hint="O valor da compra será mostrado aqui"
+            android:inputType="text"
+            android:lineSpacingExtra="8sp"
+            android:textAppearance="@style/TextAppearance.AppCompat.Body2" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
